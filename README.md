@@ -169,3 +169,9 @@ https://www.youtube.com/@kalyanibanerjee9911/videos
 - Trans-Siberian Railway
 - [St Petersburg and Hermitage](https://www.youtube.com/watch?v=8iSBVIHCRdc)
 
+
+## 🇧🇷 Brazil 
+
+- Manaus for Amazonas
+- river cruise 🚢 
+- house 🏠  on stilts at treetop height
