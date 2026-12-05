@@ -175,3 +175,8 @@ https://www.youtube.com/@kalyanibanerjee9911/videos
 - Manaus for Amazonas
 - river cruise 🚢 
 - house 🏠  on stilts at treetop height
+
+## 🥾 Hiking essentials
+
+- [Hiking essentials](hiking.md)
+
