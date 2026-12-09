@@ -140,6 +140,7 @@ https://www.youtube.com/@kalyanibanerjee9911/videos
 - [Trekking and companies in India](https://youtu.be/CCF6mYRuDSw?si=e4BwE0lBdXFkrev8&t=27), IndiaHikes, Trek The Himalayas (Kashmir Great Lakes Trek), FredPaix Adventures (Diya) 
 - [Kedarkanth hike](https://www.youtube.com/watch?v=InI8qyY_Y0o)
 - [Sandhakpu or Goechala in sikkim]()
+- [Kinnaur Himachal Pradesh](https://www.youtube.com/shorts/qXOPlZoQZhw)
 - [Namsai Arunachal Pradesh](https://www.instagram.com/p/DfZ2TeaEktT/)
 - [Shillong Meghalaya Cherry Blossoms](https://www.youtube.com/shorts/6KRMhkS7BqA)
 
