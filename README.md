@@ -157,6 +157,8 @@ https://www.youtube.com/@kalyanibanerjee9911/videos
 - [India train booking website](https://www.irctc.co.in/nget/train-search)
 - [India train catering booking app](https://play.google.com/store/apps/details?id=com.irctc.fot&hl=en&pli=1) and [webpage IRCTC](https://www.ecatering.irctc.co.in/)
 
+- Before travel fill out [air suvidha form online]()https://airsuvidha.civilaviation.gov.in) and [eArrival online](https://indianvisaonline.gov.in/earrival/)
+
 ## Other interesting places
 
 - [Interesting offbeat places](interesting_places.md)
