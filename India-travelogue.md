@@ -4,4 +4,8 @@
 
 ![image](images/shop_chennai.jpeg)
 
-- 
+- [The peaceful ☮️  and tranquil campus of IIT Madras](https://www.youtube.com/shorts/5uSeQcGg1CY)
+
+- [A 🐱 cat in IIT Madras](https://www.youtube.com/shorts/A6-qMB31lLg). It must be very intelligent!
+
+- [Hanging 🪴 gardens in Bangalore airport](https://www.youtube.com/shorts/DxkiPsO04r4)
