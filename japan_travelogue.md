@@ -1,5 +1,8 @@
 # Japan travelogue
 
+This documents my travel in Japan. If you want to visit the final resting place of Subhas Chandra Bose please see this [video📹 ](https://www.youtube.com/watch?v=eqpd21FD8sA&t=621s). This shows the exact directions to visit _Renkoji_ temple in Tokyo.
+
+
 ## A monk and a warrior
 
 After months or potentially years of thinking about this, I had finally found the place. I was standing in front of Subhas Chandra Bose’s last resting place (Renkoji temple, Tokyo). 
