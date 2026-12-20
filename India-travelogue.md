@@ -16,7 +16,7 @@
 
 - Kanchipuram
 
-- Saree weaving machine for silk saree. Each saree can take upto 10 days to weave.
+- [Saree weaving machine for silk saree.](https://www.youtube.com/shorts/F6gKE3IJy3I) Each saree can take upto 10 days to weave.
 
 - The temples in Kanchipuram were simply amazing. Here is some of the sculpture.
 
@@ -27,5 +27,7 @@
 - I was standing inside one of these massive temple complexes. And these are _massive_ temple complexes. Once the crowd died down, I felt a moment of stillness. I felt I was transported across time hundreds of years ago. The people around me seemed to disappear. I could see people come and go over the ages. Their lives revolving around the temple. People being born, being raised and passing away while the temple remained the one constant thing in their life.
 
 It made me feel as if none of us mattered and also _all_ of us mattered.
+
+[Video of temple 🎥](https://www.youtube.com/shorts/8gZ24qM9G3M)
 
 
