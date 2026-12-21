@@ -38,3 +38,5 @@ It made me feel as if none of us mattered and also _all_ of us mattered.
 
 - The temples of South India are very colourful! See this [temple](https://www.youtube.com/shorts/QwmMcO55S-s)
 
+- [The temples are also very tall!](https://www.youtube.com/shorts/3N-npgFjJVc)
+
