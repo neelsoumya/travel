@@ -40,3 +40,5 @@ It made me feel as if none of us mattered and also _all_ of us mattered.
 
 - [The temples are also very tall!](https://www.youtube.com/shorts/3N-npgFjJVc)
 
+![image](images/bas_relief_chennai.jpeg)
+
