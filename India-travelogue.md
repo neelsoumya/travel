@@ -32,4 +32,9 @@ It made me feel as if none of us mattered and also _all_ of us mattered.
 
 [Video of temple 🎥](https://www.youtube.com/shorts/8gZ24qM9G3M)
 
+- [Temple walkthrough Kanchipuram](https://www.youtube.com/shorts/2dS0ztFpljE)
+
+- [A 🤩 beautiful shop in Kanchipuram temple in 🇮🇳 India](https://www.youtube.com/shorts/3dJ56FmHtfU)
+
+- The temples of South India are very colourful! See this [temple](https://www.youtube.com/shorts/QwmMcO55S-s)
 
