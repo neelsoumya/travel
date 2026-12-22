@@ -42,3 +42,6 @@ It made me feel as if none of us mattered and also _all_ of us mattered.
 
 ![image](images/bas_relief_chennai.jpeg)
 
+- A beautiful 🦋 butterfly in Guindy National Park Chennai 🇮🇳 India
+
+![image](images/butterfly_guindy.jpeg)
