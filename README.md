@@ -120,6 +120,7 @@ https://www.youtube.com/@kalyanibanerjee9911/videos
 ## India
 
 - [India 🧳 travelogues](India-travelogue.md)
+- [In the shade of a 🥭 mango 🌳 tree](mango_tree.md)
 
 - [Amazing India](amazing-india.md)
 - Dudhsagar falls near Goa
