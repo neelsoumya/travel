@@ -120,6 +120,7 @@ https://www.youtube.com/@kalyanibanerjee9911/videos
 ## India
 
 - [India 🧳 travelogues](India-travelogue.md)
+- [🚂 Train journey in 🇮🇳 India (2026)](india_train_2026.md)
 - [In the shade of a 🥭 mango 🌳 tree](mango_tree.md)
 
 - [Amazing India](amazing-india.md)
