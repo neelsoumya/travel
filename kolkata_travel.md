@@ -24,3 +24,11 @@ Some images from trip to Kolkata India.
 - [Oasis and heaven in the outskirts of Kolkata](https://www.youtube.com/shorts/HyStbzV8dbQ)
 
 - [Santa claus 🎅 in Kolkata](https://www.youtube.com/shorts/TDyRUCLVFho)
+
+- Oasis outside Kolkata India
+
+![image](images/oasis_1.jpeg)
+
+- A bus ticket 🚌 
+
+![image](images/ticket.jpeg)
