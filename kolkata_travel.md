@@ -32,3 +32,11 @@ Some images from trip to Kolkata India.
 - A bus ticket 🚌 
 
 ![image](images/ticket.jpeg)
+
+- A beautiful temple in south Kolkata 🇮🇳 India
+
+![image](images/temple_worship.jpeg)
+
+- Worship in progress outside a temple. This was quite impromptu and seemed a large group of people had gathered in the evening to worship. This is quite common in West Bengal and is called `shondhe` (evening worship)
+
+![image](images/temple.jpeg)
