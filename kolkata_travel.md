@@ -40,3 +40,11 @@ Some images from trip to Kolkata India.
 - Worship in progress outside a temple. This was quite impromptu and seemed a large group of people had gathered in the evening to worship. This is quite common in West Bengal and is called `shondhe` (evening worship)
 
 ![image](images/temple.jpeg)
+
+- While wandering I chanced across a beautiful museum. It turned out I had studied right next to it when I was 5 years old! I had never known it was a museum. How less is our appreciation for things we grow up around (and we take for granted)
+
+![image](images/museum_behala.jpeg)
+
+![image](images/museum_behala2.jpeg)
+
+![image](images/museum_behala3.jpeg)
