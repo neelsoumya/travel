@@ -15,3 +15,12 @@ Some images from trip to Kolkata India.
 ![image](images/chop.jpeg)
 
  
+- [A fish market with a massive 3 foot long (8 kg weight 🐠 fish) called `rui`](https://www.youtube.com/shorts/dbyJp5yLcg8)
+
+- [A fiesta in Kolkata in winter time (colloquially called a cultural programme)](https://www.youtube.com/shorts/mRuxXdi06GY)
+
+- [Kolkata international airport](https://www.youtube.com/shorts/CZLVvtOWEeI)
+
+- [Oasis and heaven in the outskirts of Kolkata](https://www.youtube.com/shorts/HyStbzV8dbQ)
+
+- [Santa claus 🎅 in Kolkata](https://www.youtube.com/shorts/TDyRUCLVFho)
