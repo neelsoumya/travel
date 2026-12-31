@@ -43,8 +43,14 @@ Some images from trip to Kolkata India.
 
 - While wandering I chanced across a beautiful museum. It turned out I had studied right next to it when I was 5 years old! I had never known it was a museum. How less is our appreciation for things we grow up around (and we take for granted)
 
+This is the [State Archaelogical Museum in Behala Kolkata India.](https://en.wikipedia.org/wiki/State_Archaeological_Museum)
+
+[Google Maps 🗺 link](google.com/maps/place/state+archaeological+museum/data=!4m2!3m1!1s0x3a027a0e9539c625:0x61c39d5c1169b7ed?sa=X&ved=1t:155783&ictx=111)
+
 ![image](images/museum_behala.jpeg)
 
 ![image](images/museum_behala2.jpeg)
 
 ![image](images/museum_behala3.jpeg)
+
+[Video](https://www.youtube.com/shorts/ZMSJtid5tGM)
