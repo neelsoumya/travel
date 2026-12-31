@@ -56,3 +56,22 @@ This is the [State Archaelogical Museum in Behala Kolkata India.](https://en.wik
 [📹 Video](https://www.youtube.com/shorts/ZMSJtid5tGM)
 
 [📹 of museum](https://www.youtube.com/shorts/4Rwi2BxVI-8)
+
+
+## Food
+
+No discussion of Kolkata is complete without food.
+
+- Foremost is `posto`
+
+![image](images/posto.jpeg)
+
+- Bengalis love 🐟 fish (this is _topse_) 
+![image](images/topse_fish.jpeg)
+
+- and topped off with dal (lentil soup). This is biuli
+![image](images/dal.jpeg)
+
+- and `bori` (fried)
+![image](images/bori.jpeg)
+
