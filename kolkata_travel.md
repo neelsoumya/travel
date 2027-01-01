@@ -121,6 +121,7 @@ Here is a picture of the shop which sells tea ☕️ , luchi (another favourite 
 
 - An apartment with CDs hanging from it
 
+![image](images/apartjment_CDs.jpeg)
 
 
 ## Food
