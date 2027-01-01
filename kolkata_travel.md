@@ -96,7 +96,8 @@ Here is a picture of the shop which sells tea ☕️ , luchi (another favourite 
 - [His birth place](https://www.netaji.org/)
 
 ![image](images/netaji_escape.jpeg)
-![image](netaji_bhavan1.jpeg) 
+![image](images/netaji_bhavan1.jpeg) 
+
 
 ## Vivekananda
 
@@ -122,6 +123,10 @@ Here is a picture of the shop which sells tea ☕️ , luchi (another favourite 
 - An apartment with CDs hanging from it
 
 ![image](images/apartjment_CDs.jpeg)
+
+- Bad grammar
+
+![image](images/sticker.jpeg)
 
 
 ## Food
