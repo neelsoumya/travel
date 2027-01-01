@@ -125,6 +125,8 @@ https://www.youtube.com/@kalyanibanerjee9911/videos
 - [Kolkata travel](kolkata_travel.md)
 - [Walking🚶  tour of Kolkata](historic_kolkata_places_list.md)
 
+- [Subhas Chandra Bose: A monk and a warrior](bose.md)
+
 - [Amazing India](amazing-india.md)
 - Dudhsagar falls near Goa
 - Malampuzha dam Kerala 🦫 
