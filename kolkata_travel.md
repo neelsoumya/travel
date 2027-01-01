@@ -55,7 +55,17 @@ This is the [State Archaelogical Museum in Behala Kolkata India.](https://en.wik
 
 [📹 Video](https://www.youtube.com/shorts/ZMSJtid5tGM)
 
-[📹 of museum](https://www.youtube.com/shorts/4Rwi2BxVI-8)
+[📹 beautiful video of museum](https://www.youtube.com/shorts/4Rwi2BxVI-8)
+
+-I spent the entire day wandering the streets of south Kolkata (Behala). There is no better way to see a living city than to walk its entire breadth, go through the shops, the museums and interact with its people.
+
+In my travels I stumbled across a museum, and an 80 year old sweet shop.
+
+I also came across a shop run by 3 very enterprising young women. I thanked one of them when she made room for me and she said _My pleasure_. I was very surprised. It felt like they were from a good family but had somehow been compelled by circumstances to start this shop. They had just started the shop and seemed to be happy running🏃 it.
+
+Here is a picture of the shop which sells tea ☕️ , luchi (another favourite which is like fried bread or pita bread) and ghughni (chickpeas in a 🍛 curry)
+
+![image](images/ghughni.jpeg)
 
 
 ## Food
