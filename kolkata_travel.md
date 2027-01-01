@@ -95,7 +95,8 @@ Here is a picture of the shop which sells tea ☕️ , luchi (another favourite 
 
 - [His birth place](https://www.netaji.org/)
 
-- 
+![image](images/netaji_escape.jpeg)
+![image](netaji_bhavan1.jpeg) 
 
 ## Vivekananda
 
