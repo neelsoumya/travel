@@ -98,6 +98,18 @@ Here is a picture of the shop which sells tea ☕️ , luchi (another favourite 
 ![image](images/netaji_escape.jpeg)
 ![image](images/netaji_bhavan1.jpeg) 
 
+- car used by Subhas Chandra Bose to escape
+
+![image](images/car_escape.jpeg)
+
+-  immortal words by Netaji
+
+![image](images/immortal_words_bose.jpeg)
+
+[video 📷 of escape route of Subhas Chandra Bose](https://www.youtube.com/shorts/vkCftgrxWmw)
+
+[video Bose home](https://www.youtube.com/shorts/hYnXRNJja-s)
+
 
 ## Vivekananda
 
