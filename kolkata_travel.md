@@ -104,6 +104,10 @@ Here is a picture of the shop which sells tea ☕️ , luchi (another favourite 
 
 -  immortal words by Netaji
 
+> I life immortal. This is the technique of the soul. The individual must die, so that the nation may live. Today I must die, so that India may live and may win freedom and glory.
+To my countrymen I say, "Forget not that the greatest curse for a man is to remain a slave. Forget not that the grossest crime is to compromise with injustice and wrong. Remember the eternal law:- You must give life, if you want to get it. And remember that the highest virtue is to battle against iniquity no matter what the cost may be" To the Government of the day I say, "Cry halt to your mad drive along the path of communalism and injustice. There is yet time to retrace your steps. Do not use a boomerang which will soon recoil on you. And do not make another Sindh of Bengal."
+I have finished. My second and last request to you is that you should not interfere forcibly with my fast, but should permit me to approach my end peacefully. In the case of Terence Macswiney, of Jatin Das, of Mahatma Gandhi and in our own case in 1926 - Government did decide not to .... Subhas Chandra Bose
+
 ![image](images/immortal_words_bose.jpeg)
 
 [video 📷 of escape route of Subhas Chandra Bose](https://www.youtube.com/shorts/vkCftgrxWmw)
