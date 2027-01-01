@@ -41,7 +41,7 @@ Now he rests an eternal sleep. He is at peace now in a truly peaceful setting.
 
 ![image](images/bose.png)
 
-
+Later I would get to see his ancestral [home](https://neelsoumya.github.io/travel/kolkata_travel.html#subhas-chandra-bose)
 
 ## Kyoto
 

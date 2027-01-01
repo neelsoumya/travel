@@ -113,6 +113,16 @@ Here is a picture of the shop which sells tea ☕️ , luchi (another favourite 
 - [another 📹](https://www.youtube.com/shorts/90GEP_I0ZyI)
 
 
+## Random things
+
+- 🐎🐴 horse mounted police in Kolkata
+
+![image](images/kolkata_police_horse.png)
+
+- An apartment with CDs hanging from it
+
+
+
 ## Food
 
 No discussion of Kolkata is complete without food.
