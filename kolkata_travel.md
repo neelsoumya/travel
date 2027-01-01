@@ -63,9 +63,14 @@ In my travels I stumbled across a museum, and an 80 year old sweet shop.
 
 I also came across a shop run by 3 very enterprising young women. I thanked one of them when she made room for me and she said _My pleasure_. I was very surprised. It felt like they were from a good family but had somehow been compelled by circumstances to start this shop. They had just started the shop and seemed to be happy running🏃 it.
 
-Here is a picture of the shop which sells tea ☕️ , luchi (another favourite which is like fried bread or pita bread) and ghughni (chickpeas in a 🍛 curry)
+Here is a picture of the shop which sells tea ☕️ , luchi (another favourite which is like fried bread or pita bread) and ghughni (chickpeas in a 🍛 curry). You can also see a carrom board. This is a game (indoor game similar to snooker but played with your fingers) and can be seen in most homes. 
 
 ![image](images/ghughni.jpeg)
+
+
+- And a picture of our home outside Kolkata with my father watering the garden 🪴 ((just started)
+
+![image](images/home_kolkata.jpeg)
 
 
 ## Food
@@ -82,6 +87,11 @@ No discussion of Kolkata is complete without food.
 - and topped off with dal (lentil soup). This is biuli
 ![image](images/dal.jpeg)
 
-- and `bori` (fried)
+- and `bori` (lentils made into a paste, mixed with spices and fried)
 ![image](images/bori.jpeg)
 
+- a 🍰 cake shop 🏬 in Kolkata India
+
+[📹 of cake shop](https://www.youtube.com/shorts/5T3W4jU0nLQ)
+
+![image](images/cake_kolkata.jpeg)
