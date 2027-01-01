@@ -73,6 +73,23 @@ Here is a picture of the shop which sells tea ☕️ , luchi (another favourite 
 ![image](images/home_kolkata.jpeg)
 
 
+- [A really old office building in central Kolkata in a historic district](https://www.youtube.com/shorts/SqBd7PScB50)
+
+![image](images/old_office_kolkata.png)
+
+- I also came across this historic church in Kolkata India. Job Charnock is buried here. The church is called St. John's church and is close to Dalhousie in central Kolkata.
+
+![image](images/historic_church_kolkata.jpeg)
+
+[📹 Video of St. John's church in central Kolkata](https://www.youtube.com/shorts/67oZMHlvN_Y)
+
+- It has a really old mango🥭 tree. See the story I wrote [here](mango_tree.md)
+
+- On historic buildings, see this really old historic building (called Raj Bhavan) which is currently the governor's residence
+
+![image](images/raj_bhavan.jpeg)
+
+
 ## Food
 
 No discussion of Kolkata is complete without food.
@@ -95,3 +112,7 @@ No discussion of Kolkata is complete without food.
 [📹 of cake shop](https://www.youtube.com/shorts/5T3W4jU0nLQ)
 
 ![image](images/cake_kolkata.jpeg)
+
+- the best bakery in Kolkata is the Great Eastern Bakery in central Kolkata
+
+[📹 Video of a really old baking oven in the Great Eastern Bakery](https://www.youtube.com/shorts/iZZj79undq8)
