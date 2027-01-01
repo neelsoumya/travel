@@ -123,6 +123,7 @@ https://www.youtube.com/@kalyanibanerjee9911/videos
 - [🚂 Train journey in 🇮🇳 India (2026)](india_train_2026.md)
 - [In the shade of a 🥭 mango 🌳 tree](mango_tree.md)
 - [Kolkata travel](kolkata_travel.md)
+- [Walking🚶  tour of Kolkata](historic_kolkata_places_list.md)
 
 - [Amazing India](amazing-india.md)
 - Dudhsagar falls near Goa

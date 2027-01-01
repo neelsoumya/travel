@@ -89,12 +89,34 @@ Here is a picture of the shop which sells tea ☕️ , luchi (another favourite 
 
 ![image](images/raj_bhavan.jpeg)
 
+## Subhas Chandra Bose 
+
+- [His final resting place in Tokyo Renkoji temple](japan_travelogue.md)
+
+- [His birth place](https://www.netaji.org/)
+
+- 
+
+## Vivekananda
+
+- Birth place
+
+## Rabindranath Tagore birthplace
+
+- Jorasanko
+
+![image](images/jorasanko.jpeg)
+
+- [📹 video jorasanko](https://www.youtube.com/shorts/kNG02siulPg)
+
+- [another 📹](https://www.youtube.com/shorts/90GEP_I0ZyI)
+
 
 ## Food
 
 No discussion of Kolkata is complete without food.
 
-- Foremost is `posto`
+- Foremost is `posto` (a Bengali delicacy)
 
 ![image](images/posto.jpeg)
 
