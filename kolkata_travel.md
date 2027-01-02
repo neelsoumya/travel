@@ -117,7 +117,20 @@ I have finished. My second and last request to you is that you should not interf
 
 ## Vivekananda
 
-- Birth place
+- Birth place and ancestral home of Swami Vivekananda in Simla Street north Kolkata
+
+![image](images/swami2.jpeg)
+
+![image](images/swami1.jpeg)
+
+- [📹 Video]()
+
+- Historic `Bethune College` where his mother studied
+
+- [video 📷 ](https://www.youtube.com/shorts/ok9sKg30C4k)
+
+![image](images/bethune.jpeg)
+
 
 ## Rabindranath Tagore birthplace
 
