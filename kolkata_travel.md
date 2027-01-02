@@ -125,6 +125,13 @@ I have finished. My second and last request to you is that you should not interf
 
 - [📹 Video]()
 
+- Inspirational life of Swami Vivekananda shown in the images below
+
+![image](images/swami5.jpeg)
+![image](images/swami4.jpeg)
+![image](images/swami3.jpeg)
+
+
 - Historic `Bethune College` where his mother studied
 
 - [video 📷 ](https://www.youtube.com/shorts/ok9sKg30C4k)
