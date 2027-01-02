@@ -203,3 +203,4 @@ No discussion of Kolkata is complete without food.
 ![image](images/kachori_putiram.jpeg)
 
 
+- Indian coffee house in college street: a historic place where intellectuals used to meet
