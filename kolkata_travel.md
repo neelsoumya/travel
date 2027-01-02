@@ -131,6 +131,7 @@ I have finished. My second and last request to you is that you should not interf
 
 ![image](images/bethune.jpeg)
 
+- The Bengal Renaissance started in the 1800s with the intellectual elite of Bengal, who were rich and dedicated their life to the service of the nation and to ensuring that our country gained independence. The vestiges of this can be seen in North Kolkata, and one can see the houses of Tagore, Subhas Chandra Bose, Vivekanda, Vidyasagar, Sister Nivedita, Henry Vivian Derozio, Raja Rammohan Roy, Bankim Chandra.....
 
 ## Rabindranath Tagore birthplace
 
@@ -151,6 +152,9 @@ I have finished. My second and last request to you is that you should not interf
 ![image](images/college_street2.jpeg)
 ![image](images/college_street1.jpeg)
 
+## Belur Math
+
+- For an authentic temple, you can visit Belur Math which is very peaceful.
 
 ## Random things
 
