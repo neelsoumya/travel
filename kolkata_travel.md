@@ -130,6 +130,15 @@ I have finished. My second and last request to you is that you should not interf
 - [another 📹](https://www.youtube.com/shorts/90GEP_I0ZyI)
 
 
+## College street
+
+- Wander along college street and see Presidency College
+- Have food in Putiram
+
+![image](images/college_street2.jpeg)
+![image](images/college_street1.jpeg)
+
+
 ## Random things
 
 - 🐎🐴 horse mounted police in Kolkata
@@ -171,3 +180,9 @@ No discussion of Kolkata is complete without food.
 - the best bakery in Kolkata is the Great Eastern Bakery in central Kolkata
 
 [📹 Video of a really old baking oven in the Great Eastern Bakery](https://www.youtube.com/shorts/iZZj79undq8)
+
+- Putiram kachuri in college street 
+
+![image](images/kachori_putiram.jpeg)
+
+
